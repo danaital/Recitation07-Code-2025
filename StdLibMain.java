@@ -3,6 +3,7 @@ public class StdLibMain {
         In in = new In("./data.txt");       
         while (!in.isEmpty()){
             StdOut.println(in.readInt());	
+            // StdOut.println(in.readLine());
         }
     }
     
