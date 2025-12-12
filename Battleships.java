@@ -32,26 +32,30 @@ public class Battleships {
         }
         boolean[][] subs = initializeBoard(N);
         boolean[][] guesses = new boolean[subs.length][subs[0].length];
+
         int userX = 0;
         int userY = 0;
         int sunk = 0;
-        int numberOfTurns = 0;
+        int numberOfTurns = 0; // ADDED IN RECITATION
+        
         //Keep playing the game until the number of sunk battleship reaches N
         while (sunk < N){
             StdOut.println("Enter your guess:");
             userX = in.readInt();
             userY = in.readInt();
-            numberOfTurns++;
+            numberOfTurns++; // ADDED IN RECITATION
+
             //check if the coordinates are within the board
             if (userX >= N || userX < 0 || userY >= N || userY < 0){
                 StdOut.println("Illegal coordinates, try again.");
                 StdOut.println();
-                continue; // moves to next iteration
+                continue; // moves to next iteration -> ENTER YOUR GUESS
             }
+            // ADDED IN RECITATION
             if (guesses[userX][userY]) {
                 StdOut.println("You already guessed here!!");
                 StdOut.println();
-                continue;
+                continue;// moves to next iteration -> ENTER YOUR GUESS
             } 
             guesses[userX][userY] = true;
             

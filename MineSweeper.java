@@ -21,20 +21,24 @@ public class MineSweeper {
 
         // Initialize the mines game
         int[][] mines = initializeMines(N, M, probability);
+        int[][] board = calculateBoard(N, M, mines);        
         
-
-        // print mines for debugging
-        System.out.println("Mines layout:");
-        printArr(mines);
-        System.out.println();
-        // calculate the game board
-        int[][] board = calculateBoard(N, M, mines);
-        System.out.println("Minesweeper Board:");
-        printArr(board);
-        System.out.println();
-        System.out.println("Final Minesweeper Game:");
         // Print the game board
         printBoard(N, M, mines, board);
+
+        // print mines for debugging
+        // System.out.println("Mines layout:");
+        // printArr(mines);
+        // System.out.println();
+        
+        // calculate the game board for debugging
+        // System.out.println("Minesweeper Board:");
+        // printArr(board);
+        // System.out.println();
+
+        System.out.println("Final Minesweeper Game:");
+        printBoard(N, M, mines, board);
+        
     }
         /**
      * Initializes a Minesweeper board with randomly placed mines based on the given probability.
