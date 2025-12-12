@@ -85,7 +85,6 @@ public class Battleships {
             N = in.readInt();
         }
         boolean[][] subs = initializeBoard(N);
-        boolean [][] guesses = new boolean[N][N];
 
         int userX = 0;
         int userY = 0;
